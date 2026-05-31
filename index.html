@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Music Distribution — Internal Dashboard</title>
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: sans-serif;
+            background: #f4f4f7;
+            margin: 0;
+            padding: 40px 20px;
+            color: #222;
+        }
+
+        h1 {
+            font-size: 1.6rem;
+            margin-bottom: 32px;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 12px;
+        }
+
+        h2 {
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+        }
+
+        .section {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            padding: 24px;
+            max-width: 820px;
+            margin-bottom: 32px;
+        }
+
+        .track {
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            padding: 16px;
+            margin-bottom: 12px;
+            background: #fafafa;
+        }
+
+        .track h3 {
+            margin: 0 0 8px;
+            font-size: 1rem;
+        }
+
+        .track p {
+            margin: 4px 0;
+            font-size: 0.9rem;
+        }
+
+        .store-list {
+            margin: 8px 0 0;
+            padding-left: 20px;
+            font-size: 0.88rem;
+            color: #444;
+        }
+
+        form input {
+            display: block;
+            margin: 6px 0;
+            padding: 7px 10px;
+            width: 320px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        form button {
+            margin-top: 12px;
+            padding: 8px 18px;
+            background: #2c6ef2;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+
+        form button:hover {
+            background: #1a55d4;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🎵 Track Distribution Dashboard</h1>
+
+<div class="section">
+    <h2>Add New Track</h2>
+    <form id="add-track-form">
+        <input type="text" name="title"       placeholder="Track title" />
+        <input type="text" name="artist_name" placeholder="Artist name" />
+        <input type="text" name="label_name"  placeholder="Label name" />
+        <button type="submit">Add Track</button>
+    </form>
+</div>
+
+<div class="section">
+    <h2>All Tracks — Q2 Revenue</h2>
+    <div id="tracks-container">Loading...</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
